@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "owner": "Kaif Brown",
+    "handle": "Kman876",
+    "contact": "kaifb003@proton.me",
+    "linkedin": null,
+    "resume": null,
+    "audience": "Hiring managers and recruiters for junior software, systems and simulation engineering roles and internships; secondary audience: small businesses hiring web design through Buildwithkbsp",
+    "generated": "2026-12-15",
+    "count": 29
+  },
+  "projects": [
+    {
+      "id": "driving-ai-ardu-sim",
+      "group": "Autonomous systems & simulation",
+      "name": "Driving AI evaluation (ArduPilot Rover in CARLA)",
+      "pitch": "Real ArduPilot Rover firmware drives a simulated campus golf cart through obstacle scenarios, comparing four sensor rigs and a learned braking policy.",
+      "stack": [
+        "Python",
+        "ArduPilot Rover 4.6.3 (SITL)",
+        "MAVLink",
+        "CARLA 0.9.16",
+        "NumPy",
+        "MLP (146-64-32-2)"
+      ],
+      "role": "Sole author",
+      "status": "working prototype",
+      "period": "Dec 2026",
+      "results": "Phase 2 evaluation: camera-only rig and LiDAR+radar rig each completed 6 of 6 runs (single obstacle and chicane, 3 seeds). Camera-only clearance was tight (0.10-0.13 m past the single obstacle); LiDAR+radar kept about 1.1-1.4 m. A reinforcement-learning pass could not beat the hand-tuned margin. A LIMITS.md states what the simulation does not show (kinematic cart body, three seeds per cell, no traffic or weather).",
+      "links": {},
+      "repo_visibility": "local only (not on GitHub)",
+      "screenshots": [
+        "assets/screenshots/kart-in-carla-campus.png"
+      ],
+      "notes": "Harness is not allowed to read simulator ground truth for obstacles; results from before a mesh-following bug fix were discarded and re-run."
+    },
+    {
+      "id": "carla-campus-sandbox",
+      "group": "Autonomous systems & simulation",
+      "name": "UTech campus digital twin in CARLA",
+      "pitch": "A KVM-isolated CARLA simulator with a campus scene generated from OpenStreetMap data and a custom-modelled golf-cart mesh, used as the test bed for the cart research.",
+      "stack": [
+        "CARLA",
+        "Python",
+        "KVM/QEMU",
+        "OpenStreetMap",
+        "systemd",
+        "Tailscale"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct-Nov 2026",
+      "results": "Campus scene widened to about 250 m with 42 buildings; custom two-seat cart mesh with solar canopy; simulator runs CPU-only (software Vulkan) in a VM on its own network node so it cannot disturb other services.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [
+        "assets/screenshots/cart-model-front34.png"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "golf-cart-major-project",
+      "group": "Autonomous systems & simulation",
+      "name": "Self-driving golf cart: Major Project research",
+      "pitch": "Final-year research on sensing configurations for a low-speed autonomous campus cart: camera only, camera plus ultrasonic, camera plus LiDAR.",
+      "stack": [
+        "Research methods",
+        "APA 7",
+        "Literature review",
+        "Ethics application",
+        "Python (analysis)"
+      ],
+      "role": "Researcher (individual Major Project)",
+      "status": "in progress",
+      "period": "Sep 2026 - ongoing",
+      "results": "Concept note, ethics application and Chapters 1-3 drafted. A findings document of 82 numbered findings is backed by 51 references checked against arXiv, Crossref and OpenAlex. An internal review rated Chapters 1-3 not yet ready, and that gap list is driving the next revision.",
+      "links": {},
+      "repo_visibility": "documents local",
+      "screenshots": [],
+      "notes": "Parts lists and prices deliberately left out of the public summary."
+    },
+    {
+      "id": "trading-executor",
+      "group": "Trading & data",
+      "name": "Demo trading executor",
+      "pitch": "A safety-first, demo-account-only execution engine for one frozen FX strategy, built to measure real fills, spreads and latency against a backtest's cost model.",
+      "stack": [
+        "Python",
+        "MetaTrader 5 (Wine)",
+        "rpyc bridge",
+        "systemd",
+        "cron",
+        "pytest"
+      ],
+      "role": "Sole author",
+      "status": "running on demo only",
+      "period": "Oct-Dec 2026",
+      "results": "About 10,500 lines and 44 commits. Refuses any non-demo account, trades at most once a day, applies server-side stops, a kill switch and a durable daily ledger, and gates every change against written acceptance criteria. Pre-registered pass/fail reports are produced from logs; they have so far not shown a trading edge, and that finding is documented, not hidden.",
+      "links": {
+        "github": "https://github.com/Kman876/trading-executor-plugin"
+      },
+      "repo_visibility": "private",
+      "screenshots": [],
+      "notes": "System description only. No account details, balances or credentials appear in this portfolio."
+    },
+    {
+      "id": "trading-researcher",
+      "group": "Trading & data",
+      "name": "FX strategy research harness",
+      "pitch": "A backtesting and robustness harness for day-trading ideas, with long-run gates that reject strategies that only look good in-sample.",
+      "stack": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Dukascopy tick data",
+        "cron"
+      ],
+      "role": "Sole author",
+      "status": "search frozen by design",
+      "period": "Oct 2026",
+      "results": "Several candidate strategies were tested with parameter sweeps, significance tests and a long-run gate; all six leading candidates failed the gate, so the search was stopped instead of tuned further.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "rural-road-network",
+      "group": "Logic, languages & theory",
+      "name": "Rural Road Network route finder",
+      "pitch": "A Prolog-reasoned road network for rural Jamaica: Prolog holds the rules and route search, Python handles admin input and a Tkinter GUI.",
+      "stack": [
+        "SWI-Prolog",
+        "Python",
+        "Tkinter",
+        "unittest",
+        "xvfb"
+      ],
+      "role": "Group assignment: integrated parts P1-P3 into main and wrote the system integration tests",
+      "status": "complete",
+      "period": "Oct-Nov 2026",
+      "results": "15 commits. Dijkstra route search over directed roads with avoid-filters (unpaved, cisterns, deep potholes, falling rocks), seasonal closures and an explanation rule. 17 unit tests plus 46 system integration tests found and fixed 7 defects at the seams between the three parts.",
+      "links": {
+        "github": "https://github.com/Kman876/RuralRoadNetwork"
+      },
+      "repo_visibility": "private",
+      "screenshots": [
+        "assets/screenshots/rrn-gui-fastest-route.png",
+        "assets/screenshots/rrn-gui-avoid-unpaved.png"
+      ],
+      "notes": "Check the 'role' line: the three-part split was a group arrangement."
+    },
+    {
+      "id": "dna-analyzer-nfa-dfa",
+      "group": "Logic, languages & theory",
+      "name": "DNA sequence pattern analyzer (NFA to DFA)",
+      "pitch": "Recognises the language ATG(AT)^n followed by a stop codon, building an epsilon-NFA and converting it to a DFA by subset construction.",
+      "stack": [
+        "Python",
+        "Automata theory",
+        "JFLAP"
+      ],
+      "role": "Group project, Member C (subset construction)",
+      "status": "complete",
+      "period": "Nov 2026",
+      "results": "11 commits. 19-state epsilon-NFA reduced to a 13-state DFA with a written walk-through (PDF) and JFLAP diagrams; whole-string matching enforced, not substring search.",
+      "links": {
+        "github": "https://github.com/Kman876/dna-analyzer-c"
+      },
+      "repo_visibility": "private",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "human-writing-plugin",
+      "group": "Logic, languages & theory",
+      "name": "human-writing: Prolog rule engine for prose",
+      "pitch": "A Claude Code plugin that scores prose with a deterministic Prolog rule engine fitted on a labelled corpus, so revisions are verified rather than guessed.",
+      "stack": [
+        "SWI-Prolog",
+        "Python",
+        "Claude Code plugin"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Nov 2026",
+      "results": "Python measures a text and writes a facts file; Prolog rules decide and print the evidence for each violation. Same text in, same verdict out.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "prompter",
+      "group": "Logic, languages & theory",
+      "name": "Prompter: voice-following teleprompter",
+      "pitch": "A macOS overlay that follows your voice through a script and answers interruptions from your own documents, with every decision made by Prolog rules.",
+      "stack": [
+        "Swift",
+        "SWI-Prolog",
+        "macOS Speech (on-device)",
+        "local LLM (optional)"
+      ],
+      "role": "Sole author",
+      "status": "prototype",
+      "period": "Nov 2026",
+      "results": "Prolog tests cover script tracking and question answering with file-and-page citations. The Mac overlay has not been exercised on this Linux machine.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "toc-tutor",
+      "group": "Logic, languages & theory",
+      "name": "Theory of Computation tutor and Prolog lab work",
+      "pitch": "A single-page study tutor for automata and Turing machines, plus plunit-tested Prolog lab solutions.",
+      "stack": [
+        "HTML/JS",
+        "SWI-Prolog",
+        "plunit"
+      ],
+      "role": "Sole author",
+      "status": "complete (coursework)",
+      "period": "Oct-Nov 2026",
+      "results": "Lab test solution backed by 15 plunit tests and a mutation check.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "language-app",
+      "group": "Web & mobile apps",
+      "name": "Language App",
+      "pitch": "A Discord-shaped chat app that removes the language barrier: write in your language, everyone reads in theirs.",
+      "stack": [
+        "TypeScript",
+        "Node 22",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
+      "role": "Sole author",
+      "status": "early: server foundation and auth only",
+      "period": "Aug 2026",
+      "results": "Server, authentication, architecture docs and decision records, a no-services 'npm run check' gate, and a Docker integration-test stack. Chat itself is not built.",
+      "links": {
+        "github": "https://github.com/Kman876/language-app"
+      },
+      "repo_visibility": "private",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "pixel-island",
+      "group": "Web & mobile apps",
+      "name": "Pixel Island",
+      "pitch": "A Dynamic Island for Android that is invisible when idle and grows out of the camera cutout for notifications, timers and music.",
+      "stack": [
+        "Kotlin",
+        "Android foreground service",
+        "NotificationListener",
+        "adb QA rig"
+      ],
+      "role": "Sole author",
+      "status": "working, sideloaded",
+      "period": "Aug 2026",
+      "results": "Mirrors the Clock app's timer, including reverse-engineering the Android 16 metric-style timer notification, with a notification-cannon QA app that posts every notification shape.",
+      "links": {
+        "github": "https://github.com/Kman876/pixel-island"
+      },
+      "repo_visibility": "public",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "isla-lumina",
+      "group": "Web & mobile apps",
+      "name": "Isla Lumina store with PHP checkout",
+      "pitch": "A jewellery storefront with a mock card gateway that follows real card-safety rules.",
+      "stack": [
+        "HTML/CSS/JS",
+        "PHP 8.3",
+        "Docker"
+      ],
+      "role": "Sole author",
+      "status": "demo",
+      "period": "Jul 2026",
+      "results": "Server-side pricing (client prices ignored), Luhn, expiry and CVC validation, order log that never stores card numbers, Stripe-style test cards.",
+      "links": {
+        "github": "https://github.com/Kman876/isla-lumina"
+      },
+      "repo_visibility": "public",
+      "screenshots": [],
+      "notes": "Mock gateway only; no real payments."
+    },
+    {
+      "id": "reels",
+      "group": "Web & mobile apps",
+      "name": "Reels: Shorts-style feed with its own recommender",
+      "pitch": "A personal vertical short-video feed with a TikTok-style recommender, a web client and an Android app.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "yt-dlp",
+        "Kotlin (Android)"
+      ],
+      "role": "Sole author (with a written shared contract between modules)",
+      "status": "working",
+      "period": "Oct-Dec 2026",
+      "results": "About 1,800 lines of Python plus an Android client; the recommender learns from watch time, loops, likes and 'not interested', and each item returns a 'why' explanation.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": "Personal use only."
+    },
+    {
+      "id": "ytok",
+      "group": "Web & mobile apps",
+      "name": "ytok: earlier feed prototype",
+      "pitch": "The design doc and first prototype for the Reels feed: teardown of TikTok's UX and watch-time ranking, ingestion service and Android app.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "yt-dlp",
+        "Kotlin"
+      ],
+      "role": "Sole author",
+      "status": "superseded by Reels",
+      "period": "Oct 2026",
+      "results": "Design document, ingestion service and Android client; backed up to cloud storage.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "tubetv",
+      "group": "Web & mobile apps",
+      "name": "TubeTV: d-pad-first TV front end",
+      "pitch": "A YouTube front end for a living-room TV, driven by arrow keys and Enter on a remote.",
+      "stack": [
+        "Python",
+        "HTML/JS",
+        "yt-dlp",
+        "systemd"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct 2026",
+      "results": "Channels row, up-next countdown and related-videos autoplay; has its own test file.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "ytmusic",
+      "group": "Web & mobile apps",
+      "name": "ytmusic: YouTube to Jellyfin music app",
+      "pitch": "A small web app that turns YouTube audio into a private, per-user Jellyfin music library.",
+      "stack": [
+        "Python",
+        "Docker",
+        "Jellyfin API"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct 2026",
+      "results": "Runs on two nodes with private per-user playlists.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "imessage-relay",
+      "group": "Web & mobile apps",
+      "name": "iMessage relay (hub and Pixel app)",
+      "pitch": "An experiment to read and send iMessage from an Android phone through a relay device.",
+      "stack": [
+        "Python",
+        "SQLite",
+        "Kotlin"
+      ],
+      "role": "Sole author",
+      "status": "experimental, not green end to end",
+      "period": "Dec 2026",
+      "results": "Hub with a message store and protocol spec plus an Android client; the system integration test did not pass.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "satnav-state",
+      "group": "Web & mobile apps",
+      "name": "satnav-state",
+      "pitch": "Cross-day state tracking for a Valhalla satellite-navigation build pipeline.",
+      "stack": [
+        "Shell",
+        "Valhalla"
+      ],
+      "role": "Sole author",
+      "status": "small utility",
+      "period": "Jun 2026",
+      "results": "State and run-log scripts for a long-running build.",
+      "links": {
+        "github": "https://github.com/Kman876/satnav-state"
+      },
+      "repo_visibility": "private",
+      "screenshots": [],
+      "notes": "On GitHub only; not on this machine."
+    },
+    {
+      "id": "ps4-wolf",
+      "group": "Systems & homelab",
+      "name": "PS4 as a Linux game-streaming console (Wolf)",
+      "pitch": "A jailbroken PS4 running CachyOS Linux, turned into a living-room console UI with GPU scaling, controller support and a phone remote.",
+      "stack": [
+        "Linux (CachyOS)",
+        "Docker",
+        "Wolf",
+        "Moonlight",
+        "Bash",
+        "Python",
+        "Android (Kotlin)",
+        "DXVK"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct 2026",
+      "results": "Wolf-up and wolf-down plugin with verified checks, a LAN-only phone remote with UDP discovery, a Jellyfin tile, and a game-performance fix that took one title to 59-60 fps by moving from wined3d to DXVK. The ledger of gates is kept in the repo.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "ps4-vce",
+      "group": "Systems & homelab",
+      "name": "PS4 video-encoder driver research",
+      "pitch": "Research and a loadable kernel module attempt to enable hardware video encode on the PS4's GPU.",
+      "stack": [
+        "C",
+        "Linux kernel module",
+        "amdgpu"
+      ],
+      "role": "Sole author",
+      "status": "research, incomplete",
+      "period": "Oct 2026",
+      "results": "Staged bring-up module (dry run, software, hardware) with safety guards; hardware stage does not yet pass.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "homelab",
+      "group": "Systems & homelab",
+      "name": "Self-hosted media and services stack",
+      "pitch": "Docker-based home server with Jellyfin, a private tailnet and per-user access.",
+      "stack": [
+        "Docker Compose",
+        "Tailscale",
+        "Jellyfin",
+        "Linux"
+      ],
+      "role": "Sole author",
+      "status": "running",
+      "period": "Oct 2026 - ongoing",
+      "results": "Services bound to the private network only; rebuild notes kept in a knowledge graph.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "mcp-servers",
+      "group": "AI tooling",
+      "name": "MCP servers: WhatsApp, Google Workspace, Moodle, campus portal, Photos, Classroom",
+      "pitch": "Model Context Protocol servers that let an AI assistant work with real accounts safely.",
+      "stack": [
+        "Python",
+        "Go",
+        "MCP",
+        "OAuth",
+        "Playwright"
+      ],
+      "role": "Author; the WhatsApp server builds on an open-source project and I rebuilt and patched its bridge",
+      "status": "working",
+      "period": "Oct-Nov 2026",
+      "results": "Design rules: deletes and sends are confirm-guarded, the campus portal server is read-only, and the Moodle server deliberately has no quiz tools.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": "Accounts and tokens are not part of this portfolio."
+    },
+    {
+      "id": "surf-plugin",
+      "group": "AI tooling",
+      "name": "surf: headless browser plugin",
+      "pitch": "A Playwright MCP server plus plugin shell that routes web tasks to a real headless Chromium and remembers corrections.",
+      "stack": [
+        "Python",
+        "Playwright",
+        "MCP",
+        "Claude Code plugin"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct 2026",
+      "results": "Text, vision and auto modes, with lessons that are replayed whenever a matching site is opened.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "claude-plugins",
+      "group": "AI tooling",
+      "name": "Claude Code plugins and skills",
+      "pitch": "A set of plugins that package my own workflows.",
+      "stack": [
+        "Claude Code plugins",
+        "Python",
+        "Bash",
+        "SWI-Prolog"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct-Nov 2026",
+      "results": "Includes ethics-paper (nine skills plus a checker), concept-note (research writing workflow), git-gh (identity and push guard), whatsapp, wolf, octave, hyperspeed-protocol and trading-executor.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "vedit",
+      "group": "AI tooling",
+      "name": "vedit: ffmpeg short-form video editor",
+      "pitch": "A command-line editor that turns one JSON spec into a finished short video, with cloud storage as input and output.",
+      "stack": [
+        "Python (stdlib only)",
+        "ffmpeg",
+        "rclone"
+      ],
+      "role": "Sole author",
+      "status": "working",
+      "period": "Oct-Nov 2026",
+      "results": "About 1,000 lines; one engine handles clips, trims, captions, title cards and music, and every one-shot command builds a spec for it. Used to make beat-locked edits.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "matlab-labs",
+      "group": "Coursework & research writing",
+      "name": "Signals and communications labs (MATLAB/Octave)",
+      "pitch": "Lab solutions with scripted checks that the output PDFs match the activity sheets.",
+      "stack": [
+        "MATLAB/Octave",
+        "Bash"
+      ],
+      "role": "Sole author",
+      "status": "complete (coursework)",
+      "period": "Oct-Nov 2026",
+      "results": "Labs 3 and 4 plus a signals set, each with a gate script.",
+      "links": {},
+      "repo_visibility": "local only",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "gsm-bluetooth",
+      "group": "Coursework & research writing",
+      "name": "GSM and Bluetooth research piece",
+      "pitch": "A researched write-up with a case study, revised through a second version.",
+      "stack": [
+        "Writing",
+        "Research"
+      ],
+      "role": "Author",
+      "status": "complete",
+      "period": "2026",
+      "results": "Two drafts with acceptance gates.",
+      "links": {},
+      "repo_visibility": "documents local",
+      "screenshots": [],
+      "notes": ""
+    },
+    {
+      "id": "buildwithkbsp",
+      "group": "Buildwithkbsp (concept demos)",
+      "name": "Buildwithkbsp concept demo sites",
+      "pitch": "My freelance web-development venture builds a demo site first and pitches second. These are concept demos for local businesses, not delivered client work.",
+      "stack": [
+        "HTML/CSS/JS",
+        "Responsive web design"
+      ],
+      "role": "Designer and developer",
+      "status": "concept demos",
+      "period": "2026",
+      "results": "Demos: Jus Natural Hair Studio, Scotchies Jamaica, Flag City Negril, Riverside Tours Jamaica.",
+      "links": {},
+      "repo_visibility": "demo files not found on this machine",
+      "screenshots": [],
+      "notes": "The demo sources are not on this machine, so there are no screenshots or links yet."
+    }
+  ]
+}
