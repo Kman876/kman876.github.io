@@ -6,4 +6,4 @@ Content for Kaif Brown's portfolio site. Not published: GitHub Pages is off and 
 - `content/projects.json`: the same projects as structured data for the site build.
 - `assets/screenshots/`: images used by the projects.
 
-Contact: kaifb003@proton.me. LinkedIn URL and résumé PDF were not found on the source machine; add `assets/resume.pdf` and set `meta.linkedin` in `projects.json` when available.
+Contact: kaifb003@proton.me. LinkedIn URL is in `meta.linkedin` in `projects.json`; the résumé is `assets/resume.pdf`.

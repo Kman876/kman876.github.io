@@ -1,10 +1,10 @@
 # Kaif Brown
 **Builder of verified systems: simulation, self-hosted infrastructure, and software with its limits written down.**
 
-Contact: kaifb003@proton.me · GitHub: [Kman876](https://github.com/Kman876) · LinkedIn: _not yet added_ · Résumé: _not yet added_
+Contact: kaifb003@proton.me · GitHub: [Kman876](https://github.com/Kman876) · LinkedIn: [kaif-brown-324871227](https://jm.linkedin.com/in/kaif-brown-324871227) · Résumé: [resume.pdf](assets/resume.pdf)
 
 ## Who this is for
-Hiring managers and recruiters for junior software, systems and simulation engineering roles and internships. A second, smaller audience is small businesses looking for a website (Buildwithkbsp).
+Hiring managers and recruiters for junior software, systems and simulation engineering roles and internships. A second, smaller audience is small businesses looking for a website.
 
 ## Bio
 I am a student in the School of Computing and Information Technology at the University of Technology, Jamaica (Faculty of Engineering and Computing). My Major Project studies sensing for a low-speed autonomous campus cart, and I built the simulation test bed for it myself: a CARLA campus, a custom cart model, and real ArduPilot Rover firmware driving it through obstacle scenarios.
@@ -33,7 +33,8 @@ Real ArduPilot Rover firmware drives a simulated campus golf cart through obstac
 - **Stack:** Python, ArduPilot Rover 4.6.3 (SITL), MAVLink, CARLA 0.9.16, NumPy, MLP (146-64-32-2)
 - **Status:** working prototype · **When:** Dec 2026
 - **Results:** Phase 2 evaluation: camera-only rig and LiDAR+radar rig each completed 6 of 6 runs (single obstacle and chicane, 3 seeds). Camera-only clearance was tight (0.10-0.13 m past the single obstacle); LiDAR+radar kept about 1.1-1.4 m. A reinforcement-learning pass could not beat the hand-tuned margin. A LIMITS.md states what the simulation does not show (kinematic cart body, three seeds per cell, no traffic or weather).
-- **Code:** local only (not on GitHub)
+- **Code:** https://github.com/Kman876/ardu-sim (public)
+- **Link:** [github.com/Kman876/ardu-sim](https://github.com/Kman876/ardu-sim)
 - **Note:** Harness is not allowed to read simulator ground truth for obstacles; results from before a mesh-following bug fix were discarded and re-run.
 
 ![Driving AI evaluation (ArduPilot Rover in CARLA)](../assets/screenshots/kart-in-carla-campus.png)
@@ -306,9 +307,9 @@ A researched write-up with a case study, revised through a second version.
 - **Results:** Two drafts with acceptance gates.
 - **Code:** documents local
 
-### Buildwithkbsp (concept demos)
+### Small business concept sites
 
-#### Buildwithkbsp concept demo sites
+#### Small business concept sites
 My freelance web-development venture builds a demo site first and pitches second. These are concept demos for local businesses, not delivered client work.
 
 - **Role:** Designer and developer
