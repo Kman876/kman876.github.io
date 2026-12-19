@@ -251,9 +251,7 @@
       "status": "early: server foundation and auth only",
       "period": "Aug 2026",
       "results": "Server, authentication, architecture docs and decision records, a no-services 'npm run check' gate, and a Docker integration-test stack. Chat itself is not built.",
-      "links": {
-        "github": "https://github.com/Kman876/language-app"
-      },
+      "links": {},
       "repo_visibility": "private",
       "screenshots": [],
       "notes": ""

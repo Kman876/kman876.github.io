@@ -142,7 +142,7 @@ A Discord-shaped chat app that removes the language barrier: write in your langu
 - **Stack:** TypeScript, Node 22, PostgreSQL, Redis, Docker
 - **Status:** early: server foundation and auth only · **When:** Aug 2026
 - **Results:** Server, authentication, architecture docs and decision records, a no-services 'npm run check' gate, and a Docker integration-test stack. Chat itself is not built.
-- **Code:** [https://github.com/Kman876/language-app](https://github.com/Kman876/language-app) (private)
+- **Code:** private
 
 #### Pixel Island
 A Dynamic Island for Android that is invisible when idle and grows out of the camera cutout for notifications, timers and music.
