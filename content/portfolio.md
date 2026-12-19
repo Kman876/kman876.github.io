@@ -222,7 +222,7 @@ Cross-day state tracking for a Valhalla satellite-navigation build pipeline.
 ### Systems & homelab
 
 #### PS4 as a Linux game-streaming console (Wolf)
-A jailbroken PS4 running CachyOS Linux, turned into a living-room console UI with GPU scaling, controller support and a phone remote.
+A PS4 running CachyOS Linux, turned into a living-room console UI with GPU scaling, controller support and a phone remote.
 
 - **Role:** Sole author
 - **Stack:** Linux (CachyOS), Docker, Wolf, Moonlight, Bash, Python, Android (Kotlin), DXVK

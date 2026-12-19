@@ -101,8 +101,10 @@
       "links": {
         "github": "https://github.com/Kman876/trading-executor-plugin"
       },
-      "repo_visibility": "private",
-      "screenshots": [],
+      "repo_visibility": "public",
+      "screenshots": [
+        "assets/screenshots/executor-market-context.png"
+      ],
       "notes": "System description only. No account details, balances or credentials appear in this portfolio."
     },
     {
@@ -123,7 +125,9 @@
       "results": "Several candidate strategies were tested with parameter sweeps, significance tests and a long-run gate; all six leading candidates failed the gate, so the search was stopped instead of tuned further.",
       "links": {},
       "repo_visibility": "local only",
-      "screenshots": [],
+      "screenshots": [
+        "assets/screenshots/researcher-forward-vs-gate.png"
+      ],
       "notes": ""
     },
     {
@@ -420,7 +424,7 @@
       "id": "ps4-wolf",
       "group": "Systems & homelab",
       "name": "PS4 as a Linux game-streaming console (Wolf)",
-      "pitch": "A jailbroken PS4 running CachyOS Linux, turned into a living-room console UI with GPU scaling, controller support and a phone remote.",
+      "pitch": "A PS4 running CachyOS Linux, turned into a living-room console UI with GPU scaling, controller support and a phone remote.",
       "stack": [
         "Linux (CachyOS)",
         "Docker",
