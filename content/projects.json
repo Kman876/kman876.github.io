@@ -305,7 +305,7 @@
       "id": "reels",
       "group": "Web & mobile apps",
       "name": "Reels: Shorts-style feed with its own recommender",
-      "pitch": "A personal vertical short-video feed with a TikTok-style recommender, a web client and an Android app.",
+      "pitch": "A short-video feed run by a background curator agent: for each active user it loops every 15 seconds, decides whether the feed is running low on content they like, searches YouTube for it, and pre-resolves the next 12 streams so a swipe plays instantly.",
       "stack": [
         "Python",
         "FastAPI",
@@ -316,7 +316,7 @@
       "role": "Sole author (with a written shared contract between modules)",
       "status": "working",
       "period": "Oct-Dec 2026",
-      "results": "About 1,800 lines of Python plus an Android client; the recommender learns from watch time, loops, likes and 'not interested', and each item returns a 'why' explanation.",
+      "results": "Agentic loop, rule-based with no LLM: each tick the curator reads the user's decayed interests and recent searches, counts unseen on-interest videos, and if fewer than 40 remain it runs up to three YouTube searches (skipping any repeated within 10 minutes). It then resolves stream URLs for the top-ranked videos with yt-dlp, and a search or 'not interested' wakes it at once to replan. Tools it calls: the recommender, the SQLite store and the yt-dlp search and resolve layer. The recommender learns from watch time, loops, likes and 'not interested', and each item returns a 'why' explanation. About 1,800 lines of Python plus an Android client.",
       "links": {},
       "repo_visibility": "local only",
       "screenshots": [],
